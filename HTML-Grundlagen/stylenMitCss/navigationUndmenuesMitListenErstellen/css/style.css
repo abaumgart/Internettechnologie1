@@ -27,7 +27,7 @@ p {
 }
 .li-nav a:hover {
   background-color: silver;
-  border: 1px solid: darkgray;
+  border: 1px solid #E40B0F;
   border-bottom: 1px solid black;
   border-right: 1px solid black;
 }
