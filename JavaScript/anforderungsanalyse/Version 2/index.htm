@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Anforderungsanalyse</title>
+</head>
+		
+<body>
+	
+<h1>Themenvorschlag einreichen</h1>
+ 
+  <form id="hinweisFormular" novalidate>
+    <p>
+      <label for="kategorie">Kategorie:</label>
+      <select id="kategorie" required>
+        <option value="">Bitte auswählen</option>
+		  
+      </select>
+    </p>
+ 
+    <p>
+      <label for="vorschlag">Ihr Themenvorschlag:</label>
+      <textarea id="vorschlag" required></textarea>
+    </p>
+ 
+    <p>
+      <label for="email">Ihre E-Mail-Adresse:</label>
+      <input type="email" id="email" required>
+    </p>
+ 
+    <button type="submit">Absenden</button>
+  </form>
+
+	<p id="meldung" role="status"></p>
+  <h2>Erfasste Daten als JSON</h2>
+  <pre id="ausgabe"></pre> <!-- Preformatted Text. Stellt Text so dar, wie er in HTML beschrieben wurde. -->
+
+	
+<script src="script.js"></script>
+</body>
+</html>
